@@ -1,6 +1,6 @@
 {
-  "version": "14.0.0.0",
+  "version": "15.0.0.0",
   "downloadUrl": "https://github.com/quocquan2705/ConverterStudioPro/releases/latest/download/Converter_Studio_Pro.exe",
-  "sha256": "8D79629D01252D33B08FBE98957696A037FEB0A43636C6AFCE7FF149073010FB",
-  "changelog": "- Ho tro day du TT 27/2020 (Tieu hoc) & TT 22/2021 (THCS/THPT).\n- Chuan hoa Van ban Dang (HD 36-HD/VPTW) & Hanh chinh (ND 30).\n- He thong Ban quyen RSA-2048 & Tu dong cap nhat."
+  "sha256": "7B0E31D24A9F02510F86F04AEE20E0B206ABDFFFA56E24D0E494B803DA7D74B7",
+  "changelog": "- An o link cap nhat trong Cai Dat cho gon chuyen nghiep.\n- Them 6 cong cu Anh Pro: Tach nen giu nguyen chat luong, Lam anh the 3x4/4x6 + to in A4, Ghep The Hoc Sinh hang loat nen trang + to A4, Scan lam net tai lieu, Xoay anh hang loat, Tach nen chu ky/con dau."
 }
