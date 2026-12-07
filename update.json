@@ -1,6 +1,6 @@
 {
   "version": "15.0.0.0",
   "downloadUrl": "https://github.com/quocquan2705/ConverterStudioPro/releases/latest/download/Converter_Studio_Pro.exe",
-  "sha256": "7B0E31D24A9F02510F86F04AEE20E0B206ABDFFFA56E24D0E494B803DA7D74B7",
-  "changelog": "- An o link cap nhat trong Cai Dat cho gon chuyen nghiep.\n- Them 6 cong cu Anh Pro: Tach nen giu nguyen chat luong, Lam anh the 3x4/4x6 + to in A4, Ghep The Hoc Sinh hang loat nen trang + to A4, Scan lam net tai lieu, Xoay anh hang loat, Tach nen chu ky/con dau."
+  "sha256": "7E2F0348B91C87991EDAE0E8F307A8D6F9B29F685D51A6B9E63591526AEAAC40",
+  "changelog": "- Logo 3D kinh mo moi cuc sac net (256x256).\n- An o link cap nhat trong Cai Dat cho gon chuyen nghiep.\n- Them 6 cong cu Anh Pro: Tach nen giu nguyen chat luong, Lam anh the 3x4/4x6 + to in A4, Ghep The Hoc Sinh hang loat nen trang + to A4, Scan lam net tai lieu, Xoay anh hang loat, Tach nen chu ky/con dau."
 }
